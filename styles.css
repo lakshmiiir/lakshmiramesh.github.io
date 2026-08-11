@@ -1,0 +1,34 @@
+/* Headshot styling on home page */
+.headshot {
+  border-radius: 50%;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  float: right;
+  margin: 0 0 1rem 2rem;
+}
+
+@media (max-width: 700px) {
+  .headshot {
+    float: none;
+    display: block;
+    margin: 0 auto 1.5rem auto;
+  }
+}
+
+/* Project card spacing */
+.project-block {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.project-block h3 {
+  margin-bottom: 0.25rem;
+}
+
+.project-tags {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+}

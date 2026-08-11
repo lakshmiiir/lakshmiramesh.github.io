@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Lakshmi Ramesh"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: resume.qmd
+        text: Resume
+      - href: projects.qmd
+        text: Projects
+      - href: education.qmd
+        text: Education
+      - href: capstone_reflection.qmd
+        text: Reflection
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/lakshmiiir
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/lakshmiiir
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:lakshmiramesh1430@gmail.com
+        aria-label: Email
+
+  page-footer:
+    center: |
+      [LinkedIn](https://www.linkedin.com/in/lakshmiiir) &nbsp;|&nbsp;
+      [GitHub](https://github.com/lakshmiiir) &nbsp;|&nbsp;
+      [Email](mailto:lakshmiramesh1430@gmail.com)
+
+format:
+  html:
+    theme:
+      light: [flatly, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
+    css: styles.css
+    toc: false
+    grid:
+      body-width: 900px

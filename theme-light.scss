@@ -1,0 +1,37 @@
+/*-- scss:defaults --*/
+
+// Load Lato from Google Fonts — clean, professional, highly legible
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+// Cocoa Latte Delight palette
+$primary:    #815F51;   // mid warm brown — links, buttons
+$secondary:  #D3B6AB;   // soft mocha accent
+$body-bg:    #F9F5F3;   // lightest cream background
+$body-color: #36241C;   // darkest cocoa brown text
+$link-color: $primary;
+
+// Fonts
+$font-family-sans-serif: "Lato", sans-serif;
+$headings-font-family: "Lato", sans-serif;
+
+/*-- scss:rules --*/
+
+.navbar {
+  font-weight: 500;
+  background-color: #36241C !important;  // darkest cocoa nav bar
+}
+
+.navbar .nav-link,
+.navbar-brand,
+.navbar-toggler-icon {
+  color: #F9F5F3 !important;  // cream text so it's readable on dark brown
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+  color: #36241C;  // darkest cocoa headings
+}
+
+.btn-outline-primary {
+  border-radius: 999px;
+}

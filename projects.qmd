@@ -1,0 +1,48 @@
+---
+title: "Projects"
+---
+
+::: {.project-block}
+### Exploratory Data Analysis on Kids' Nightmare Patterns and Psychological Impact
+<span class="project-tags">Python · Pandas · Seaborn · WordCloud</span>
+
+Performed an in-depth exploratory data analysis on a dataset of children (ages 4–10) to investigate how nightmare patterns relate to school-related psychological problems.
+
+[View Code](https://github.com/lakshmiiir/EDA_Nightmare_Data/blob/main/EDA_children_nightmare_data_project/EDA_children_nightmare_data_project.ipynb) &nbsp;|&nbsp; [Read More →](nightmares.qmd)
+:::
+
+::: {.project-block}
+### 2020 Presidential Election Results Dashboard
+<span class="project-tags">Tableau · Data Visualization</span>
+
+Built an interactive Tableau dashboard analyzing the 2020 election, integrating electoral results with demographic, educational, and occupational data to explore how race, education, and job distribution shaped voting patterns across states.
+
+[View Interactive Dashboard](https://public.tableau.com/app/profile/lakshmi.ramesh/viz/2020USPresidentialElectionDashboard/2020U_S_PRESIDENTIALELECTIONRESULTS) &nbsp;|&nbsp; [Read More →](election_dashboard.qmd)
+:::
+
+::: {.project-block}
+### Job Application Tracker
+<span class="project-tags">Python · SQLite · Notion API</span>
+
+Built a Python automation tool to streamline job tracking by storing applications in a local SQLite database and automatically creating corresponding entries in a Notion database via API calls.
+
+[View Code](https://github.com/lakshmiiir/Job-Application-Tracker-/blob/main/job_application.py) &nbsp;|&nbsp; [Read More →](job_tracker.qmd)
+:::
+
+::: {.project-block}
+### Spotify Song Popularity Prediction
+<span class="project-tags">Python · Linear Regression · Scikit-learn</span>
+
+Built and evaluated linear regression models to predict song popularity (stream counts) using Spotify audio features. Explored data distributions, tested single- and multi-feature models, and compared performance using Residual Sum of Squares (RSS).
+
+[View Code](https://github.com/lakshmiiir/Spotify-Song-Popularity-Prediction/blob/main/Spotify-Song-Popularity-Prediction.ipynb) &nbsp;|&nbsp; [Read More →](spotify_prediction.qmd)
+:::
+
+::: {.project-block}
+### Dialogue Classification
+<span class="project-tags">Python · NLP · Logistic Regression</span>
+
+Developed a text classification model to predict whether a line of dialogue from *How I Met Your Mother* was spoken by the character Marshall. Used CountVectorizer to transform dialogue into features and trained a logistic regression classifier, applying cross-validation and feature selection to improve performance and highlight the most predictive words.
+
+[View Code](https://github.com/lakshmiiir/Dialogue-Classification/blob/main/Dialogue%20Classification.ipynb) &nbsp;|&nbsp; [Read More →](dialogue_classification.qmd)
+:::

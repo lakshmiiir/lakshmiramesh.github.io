@@ -1,0 +1,28 @@
+---
+title: "Exploratory Data Analysis on Kids' Nightmare Patterns"
+---
+
+[← Back to Projects](projects.qmd) &nbsp;|&nbsp; [View Full Python Code](https://github.com/lakshmiiir/EDA_Nightmare_Data/blob/main/EDA_children_nightmare_data_project/EDA_children_nightmare_data_project.ipynb)
+
+**Overview:** This project investigates the relationship between children's (ages 4–10) nightmare patterns and their psychological challenges at school. The analysis highlights how sleep quality, environmental factors, and recent life changes contribute to nightmare frequency and related behavioral or emotional difficulties.
+
+**Goal:** Use data science techniques to explore how sleep disruptions may be linked to school-related problems, giving insights that parents and educators can use to better understand children's well-being.
+
+**Dataset:** Children ages 4–10; demographics (age, gender), nightmare patterns (frequency, content, fear-related elements), sleep patterns (consistent/irregular), environmental context (sleep environment, recent life changes), and psychological outcomes (school-related challenges, parental observations).
+
+**Methodology:** Began with data cleaning and transformation — addressing missing values, standardizing categorical variables, and creating binary features such as "Has Recent Life Changes" and "Irregular Sleep Pattern." Moved into exploratory data analysis, examining distributions, identifying correlations, and conducting subgroup analyses across age and gender. Finished with visualization using Matplotlib, Seaborn, and WordCloud to highlight key patterns and generate word clouds of common nightmare themes.
+
+<!-- Add a chart or word cloud image here, e.g.:
+![](media/nightmares_wordcloud.png)
+-->
+
+**Key Findings:**
+
+- Children with frequent nightmares were more likely to have irregular sleep patterns and recent life changes (such as moving homes or academic pressure).
+- A strong link was found between nightmare frequency and psychological problems at school, including anxiety, fear, and lack of focus.
+- Female children reported a higher prevalence of fear-related nightmares compared to males.
+- Environmental triggers, such as shared rooms or background noise, correlated with more frequent nightmares.
+
+**Tools & Technologies:** Python (Pandas, NumPy, Matplotlib, Seaborn, WordCloud), Jupyter Notebook (VS Code)
+
+**Impact & Reflection:** This project strengthened my skills in data cleaning, visualization, and storytelling with data. It reinforced how data science can uncover insights with real-world social implications — in this case, highlighting how sleep patterns may serve as early warning signs for children's mental health challenges.

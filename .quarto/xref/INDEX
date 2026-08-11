@@ -1,0 +1,35 @@
+{
+  "resume.qmd": {
+    "resume.html": "3421249e"
+  },
+  "job_tracker.qmd": {
+    "job_tracker.html": "866842e7"
+  },
+  "dialogue_classification.qmd": {
+    "dialogue_classification.html": "2fbf926a"
+  },
+  "projects.qmd": {
+    "projects.html": "ea71f5a5"
+  },
+  "index.qmd": {
+    "index.html": "64af7b78"
+  },
+  "spotify_prediction.qmd": {
+    "spotify_prediction.html": "41017453"
+  },
+  "education.qmd": {
+    "education.html": "5f5cdd14"
+  },
+  "nightmares.qmd": {
+    "nightmares.html": "a6567e60"
+  },
+  "election_dashboard.qmd": {
+    "election_dashboard.html": "f43ec6a1"
+  },
+  "election_dashboard_1.qmd": {
+    "election_dashboard_1.html": "62ab82ff"
+  },
+  "capstone_reflection.qmd": {
+    "capstone_reflection.html": "38e0fa97"
+  }
+}

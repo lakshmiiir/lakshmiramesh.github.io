@@ -1,0 +1,39 @@
+/*-- scss:defaults --*/
+
+// Load Lato from Google Fonts — clean, professional, highly legible
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+// Dark theme = exact inverse of the light theme (Cocoa Latte Delight)
+// Light theme:  bg #F9F5F3 / text #36241C / navbar #36241C (dark) with cream text
+// Dark theme:   bg #36241C / text #F9F5F3 / navbar #F9F5F3 (light) with dark text
+$primary:    #815F51;   // same accent brown as light mode — reads fine on both
+$secondary:  #D3B6AB;   // same soft mocha accent
+$body-bg:    #36241C;   // was the light theme's TEXT color — now the background
+$body-color: #F9F5F3;   // was the light theme's BACKGROUND color — now the text
+$link-color: $primary;
+
+// Fonts
+$font-family-sans-serif: "Lato", sans-serif;
+$headings-font-family: "Lato", sans-serif;
+
+/*-- scss:rules --*/
+
+.navbar {
+  font-weight: 500;
+  background-color: #F9F5F3 !important;  // was dark in light mode — now light, inverted
+}
+
+.navbar .nav-link,
+.navbar-brand,
+.navbar-toggler-icon {
+  color: #36241C !important;  // dark text on the now-light nav bar
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+  color: #F9F5F3;  // inverted heading color to match the new light-on-dark body text
+}
+
+.btn-outline-primary {
+  border-radius: 999px;
+}

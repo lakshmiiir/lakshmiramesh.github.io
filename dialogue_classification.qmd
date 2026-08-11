@@ -1,0 +1,23 @@
+---
+title: "Dialogue Classification"
+---
+
+[← Back to Projects](projects.qmd) &nbsp;|&nbsp; [View Full Python Code](https://github.com/lakshmiiir/Dialogue-Classification/blob/main/Dialogue%20Classification.ipynb)
+
+**Overview:** This project explores the use of machine learning to classify television dialogue. Specifically, it investigates whether a line of dialogue from *How I Met Your Mother* was spoken by the character Marshall. By applying Natural Language Processing (NLP) techniques and logistic regression, the project demonstrates how text can be transformed into structured data for predictive modeling.
+
+**Goal:** The aim of this project was to develop and evaluate a text classification model capable of distinguishing Marshall's lines from other characters'. Beyond accuracy, the goal was to experiment with feature selection and interpretability, showing how different words influence classification decisions.
+
+**Dataset:** Lines of dialogue taken from *How I Met Your Mother* (Seasons 1–6), including dialogue text (raw lines spoken by characters) and character labels (speaker identity). The target variable is a binary column, `is_Marshall`, indicating whether the dialogue belongs to Marshall (1) or not (0).
+
+**Methodology:** Began with preprocessing steps such as splitting the dataset into training and testing subsets and vectorizing text data. Using `CountVectorizer`, dialogue was converted into a bag-of-words representation, creating a numerical feature matrix. Trained a logistic regression classifier, achieving strong predictive accuracy compared to the baseline majority-class model. To further refine the approach, implemented k-fold cross-validation and experimented with feature selection thresholds, analyzing how removing less influential words affected accuracy.
+
+**Key Findings:**
+
+- The logistic regression model achieved an accuracy of 91.6%, significantly outperforming the baseline classifier.
+- Feature selection analysis showed that restricting the model to words with stronger coefficients still maintained accuracy above 92%, within an optimal threshold range of 0.225–0.35.
+- Examination of logistic regression coefficients revealed which words were most predictive of Marshall's dialogue style.
+
+**Tools & Technologies:** Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn); Evaluation: Logistic Regression, Cross-Validation, Accuracy Score
+
+**Impact & Reflection:** This project strengthened my understanding of Natural Language Processing (NLP) and machine learning fundamentals, particularly in applying logistic regression to text data. Beyond the technical work, it highlighted the importance of balancing performance with interpretability. The project connects directly to real-world applications such as spam detection, sentiment analysis, or customer support chat classification, showing how relatively simple models can generate meaningful, interpretable insight.

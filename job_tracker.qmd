@@ -1,0 +1,26 @@
+---
+title: "Job Application Tracker"
+---
+
+[← Back to Projects](projects.qmd) &nbsp;|&nbsp; [View Full Python Code](https://github.com/lakshmiiir/Job-Application-Tracker-/blob/main/job_application.py)
+
+**Overview:** This project is a Python-based automation tool designed to streamline the process of tracking job applications. It integrates a local SQLite database with a Notion database through API calls, ensuring each application is consistently logged, validated, and mirrored across platforms. By automating what is often a manual and repetitive process, this tool saves time, reduces errors, and creates a structured way to manage job applications.
+
+**Goal:** To build a reliable and efficient system for tracking job applications that combines the flexibility of a local database with the organization of Notion. The automation eliminates duplicate data entry, enforces consistency across fields, and creates a foundation for future extensions like reminders or analytics dashboards.
+
+**Dataset:** The dataset is self-generated through the job application process, with fields for Industry, Company Name, Job Title, Location, Link (direct to posting), Referral (yes/no checkbox), Status (Not started, In progress, Done), Application Status (Accepted, Rejected, Interview, No Response Yet), Deadline (ISO 8601 date format for Notion compatibility), Applied Date (default set to today's date), and Notes.
+
+**Methodology:** Began with database creation in DB Browser for SQLite, manually designing the schema for the applications table with 11 fields covering industry, status, company, deadlines, and notes. Tested the database in DB Browser, then used Python to connect to it with the `init_db()` function and add new applications with the `add_to_db()` function, which returns a unique ID to confirm each entry was saved. To extend functionality, created the `add_to_notion()` function, which uses the Notion API to send applications from the database into Notion — ensuring fields like status and application status only use the allowed options, and formatting dates correctly so they work with Notion. This ensures every new application is automatically added to Notion with a direct URL for easy access.
+
+**Key Features & Findings:**
+
+- **Automation:** Every new job application is saved in SQLite and sent to Notion in one step.
+- **Reliable Data:** The system checks for correct statuses and date formats before saving.
+- **Well-Structured:** The database includes all key details, with space for notes and referral info.
+- **Expandable:** The design makes it easy to add new features like reminders or dashboards later if needed.
+
+**Tools & Technologies:** DB Browser for SQLite, Python (sqlite3, requests, datetime, os), Notion API, Visual Studio Code
+
+**Impact & Reflection:** By starting with a manual database design in DB Browser, I gained a strong foundation in relational schema planning. Transitioning into Python gave me experience with end-to-end automation, including database connectivity and API integration.
+
+This tool has become my active job application tracker, helping me easily log and organize applications in a structured, automated way. More broadly, it demonstrates how combining databases, Python, and APIs can turn everyday workflows into efficient, scalable systems.

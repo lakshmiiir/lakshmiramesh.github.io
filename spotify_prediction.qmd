@@ -1,0 +1,24 @@
+---
+title: "Spotify Song Popularity Prediction"
+---
+
+[← Back to Projects](projects.qmd) &nbsp;|&nbsp; [View Full Python Code](https://github.com/lakshmiiir/Spotify-Song-Popularity-Prediction/blob/main/Spotify-Song-Popularity-Prediction.ipynb)
+
+**Overview:** This project explores the factors that influence a song's popularity on Spotify, measured by the number of streams. By analyzing audio and metadata features such as tempo, danceability, energy, and key, the goal was to identify which characteristics are most strongly associated with higher popularity and build regression models to predict streaming counts.
+
+**Goal:** Apply linear regression techniques to predict Spotify stream counts using audio features, and evaluate which features most meaningfully contribute to popularity. This project highlights how data science methods can be applied to real-world entertainment data and provide insights into music industry trends.
+
+**Dataset:** A modified Spotify dataset covering track name and artist(s) (excluded from modeling as text data), tempo (BPM), danceability, instrumentalness, energy, speechiness, valence, liveness, and musical key indicators, with song popularity measured as total streams.
+
+**Methodology:** Began by splitting the dataset into training (80%) and testing (20%) subsets, and defined Residual Sum of Squares (RSS) as the main evaluation metric to measure predictive error. Explored the data by calculating the mean and median stream counts to assess central tendency and visualized distributions to identify skewness and outliers. Model building progressed in stages: starting with a single-feature regression using energy, moving to a four-feature model that included tempo (BPM), danceability, instrumentalness, and speechiness, and finally conducting exhaustive pair testing across all possible two-feature combinations to find the best-performing pair. Each model was evaluated using RSS, and results showed that while certain pairs, like danceability and key C#, offered predictive value, the four-feature model ultimately achieved the strongest performance.
+
+**Key Findings:**
+
+- Tempo (BPM) had a positive effect on stream counts, while other features in the 4-feature model showed negative relationships.
+- The best 2-feature model combined danceability and key C#, but it underperformed compared to the full 4-feature model.
+- The 4-feature model minimized RSS, making it the most effective for predicting streams in this dataset.
+- Data distribution was highly right-skewed, with a few songs reaching extremely high streaming counts, pulling the mean above the median.
+
+**Tools & Technologies:** Python (Pandas, NumPy, scikit-learn — Linear Regression, Matplotlib, Seaborn), Jupyter Notebook / Visual Studio Code
+
+**Impact & Reflection:** This project strengthened my understanding of linear regression modeling, feature selection, and error evaluation metrics. It demonstrated how model complexity affects predictive performance and emphasized the importance of balancing interpretability with accuracy. Beyond technical skills, it also showed how data science can be applied in creative industries like music to uncover patterns and trends that drive real-world popularity.

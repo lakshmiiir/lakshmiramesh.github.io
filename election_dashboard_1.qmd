@@ -1,0 +1,28 @@
+---
+title: "2020 Presidential Election Results Dashboard"
+---
+
+[← Back to Projects](projects.qmd) &nbsp;|&nbsp; [View Interactive Dashboard](https://public.tableau.com/app/profile/lakshmi.ramesh/viz/2020USPresidentialElectionDashboard/2020U_S_PRESIDENTIALELECTIONRESULTS)
+
+**Overview:** This project explores the 2020 U.S. Presidential Election results through an interactive Tableau dashboard. By integrating state-level electoral outcomes with demographic, educational, and occupational data, the dashboard highlights how social and economic factors influenced voting behavior across states.
+
+*(A live embedded version of the dashboard will go here — [view it on Tableau Public](https://public.tableau.com/app/profile/lakshmi.ramesh/viz/2020USPresidentialElectionDashboard/2020U_S_PRESIDENTIALELECTIONRESULTS) in the meantime.)*
+
+**Goal:** The objective was to use interactive data visualization to examine how race, education, and job distribution shaped electoral outcomes. The dashboard enables users to filter by state, battleground status, and demographic categories, making it possible to uncover nuanced patterns in voter behavior.
+
+**Dataset:** [Ultimate U.S. Election Dataset (Kaggle)](https://www.kaggle.com/datasets/essarabi/ultimate-us-election-dataset) — state-level and county-level data from the 2020 U.S. Presidential Election, including electoral results (popular vote totals and electoral votes), demographic data (race, population distributions), education levels (high school, bachelor's, and graduate attainment), and occupational categories and job distributions.
+
+**Methodology:** Sourced the U.S. election dataset from Kaggle and imported it into Excel for preprocessing, cleaning inconsistencies such as misformatted 2020 vote percentage columns and converting them into proper percentage formats, then standardized the data for smooth integration into Tableau. Loaded the cleaned dataset into Tableau, created relationships between electoral, demographic, and occupational variables, and built calculated fields to enable state-level and battleground-specific analysis. Developed interactive visualizations, including maps, bar charts, and line plots, that let users explore electoral results alongside demographic and educational trends, with the dashboard designed for usability so viewers could easily filter and compare states.
+
+**Key Findings:**
+
+- States with higher rates of bachelor's degree attainment leaned more toward Democratic outcomes.
+- Racial demographics correlated strongly with party preference, with minority populations more likely to vote Democratic.
+- States with larger manufacturing and trade-related workforces leaned Republican, showing the role of economic structure in shaping voting behavior.
+- The dashboard's comparisons between popular votes and electoral votes highlighted the electoral system's role in shaping outcomes.
+
+**Tools & Technologies:** Tableau, Excel, [Ultimate U.S. Election Dataset (Kaggle)](https://www.kaggle.com/datasets/essarabi/ultimate-us-election-dataset)
+
+**Impact & Reflection:** This project strengthened my ability to prepare datasets for visualization, from handling formatting issues in Excel to designing interactive dashboards in Tableau. Beyond the technical skills, it emphasized the power of storytelling with data visualization. By weaving together electoral outcomes with demographic, educational, and occupational trends, I learned how to move beyond presenting numbers to crafting a narrative that explains why patterns exist and what they mean.
+
+The dashboard tells a story about how different social and economic forces shaped the 2020 election. Designing it challenged me to think critically about how layout, color, and interactivity guide the audience's interpretation. Most importantly, this project reinforced how effective data storytelling can make complex political and demographic data more engaging, accessible, and impactful for diverse audiences.
