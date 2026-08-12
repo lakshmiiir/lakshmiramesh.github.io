@@ -1,8 +1,7 @@
 ---
-title: "Credit Card Fraud Detection"
+title: "Credit Card Fraud Detection + Dashboard"
 ---
 
-# Credit Card Fraud Detection
 
 [← Back to Projects](projects.qmd) &nbsp;|&nbsp; [View Full Code](https://github.com/lakshmiiir/credit-card-fraud-detection) &nbsp;|&nbsp; [View Interactive Dashboard](https://public.tableau.com/app/profile/lakshmi.ramesh2431/viz/CreditCardDetectionDashboard/Dashboard1)
 

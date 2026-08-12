@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Credit Card Fraud Detection – Lakshmi Ramesh</title>
+<title>Credit Card Fraud Detection + Dashboard – Lakshmi Ramesh</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -317,7 +317,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Credit Card Fraud Detection</h1>
+<h1 class="title">Credit Card Fraud Detection + Dashboard</h1>
 </div>
 
 
@@ -334,8 +334,6 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="credit-card-fraud-detection" class="level1">
-<h1>Credit Card Fraud Detection</h1>
 <p><a href="./projects.html">← Back to Projects</a> &nbsp;|&nbsp; <a href="https://github.com/lakshmiiir/credit-card-fraud-detection">View Full Code</a> &nbsp;|&nbsp; <a href="https://public.tableau.com/app/profile/lakshmi.ramesh2431/viz/CreditCardDetectionDashboard/Dashboard1">View Interactive Dashboard</a></p>
 <p><strong>Overview:</strong> This project builds a machine learning pipeline to detect fraudulent credit card transactions in a real-world, highly imbalanced dataset — only 0.173% of transactions are fraud. The project covers the full workflow: exploratory analysis, model comparison, threshold tuning based on a stated business tradeoff, SQL querying, and an interactive Tableau dashboard.</p>
 <p><strong>Goal:</strong> Build a model that flags likely-fraudulent transactions for review, while navigating the central challenge of fraud detection: the target class is extremely rare, so a model optimized for the wrong metric (accuracy) can look excellent on paper while being completely useless in practice. The goal was to land on a model and decision threshold that a real fraud operations team could actually act on — catching as much fraud as possible without burying reviewers in false alarms.</p>
@@ -353,7 +351,6 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Impact &amp; Reflection:</strong> The final model gives a fraud operations team a genuinely usable tool — a review queue where roughly 19 out of 20 flagged transactions are worth investigating, catching the large majority of fraud without generating the kind of noise that erodes trust in a system over time. The most valuable part of this project wasn’t the modeling itself, since Random Forest and Logistic Regression are both standard algorithms — it was the judgment layered on top: recognizing that accuracy would be actively misleading before writing a single line of modeling code, testing a 90%-recall target and letting the data show it wasn’t the right choice, and translating a threshold decision into a plain-language sentence a non-technical stakeholder could sign off on.</p>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
