@@ -1,7 +1,5 @@
 # Lakshmi Ramesh — Portfolio Site (Quarto)
 
-This is a Quarto website scaffold, pre-filled with your content, ready to render and deploy to GitHub Pages — same stack as https://rroggenk.github.io/.
-
 ## 1. Install what you need
 
 **Quarto** (the tool that turns these `.qmd` files into a website):
